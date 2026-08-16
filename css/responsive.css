@@ -1,0 +1,789 @@
+/* =========================================================
+   NOVATECH
+   RESPONSIVE DESIGN
+========================================================= */
+
+
+/* =========================================================
+   GRANDES TABLETTES
+   1100px et moins
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .hero-grid {
+        gap: 45px;
+    }
+
+    .navbar {
+        gap: 19px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .floating-card-one {
+        right: -5px;
+    }
+
+    .floating-card-two {
+        left: -10px;
+    }
+}
+
+
+/* =========================================================
+   TABLETTES
+   900px et moins
+========================================================= */
+
+@media (max-width: 900px) {
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    .nav-container {
+        min-height: 72px;
+    }
+
+    .navbar {
+        gap: 14px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        padding:
+            80px 0
+            90px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+
+        text-align: center;
+    }
+
+    .hero-content {
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .hero h1 {
+        max-width: 800px;
+
+        font-size:
+            clamp(
+                44px,
+                8vw,
+                62px
+            );
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-trust {
+        justify-content: center;
+    }
+
+
+    /* =========================
+       HERO VISUAL
+    ========================= */
+
+    .hero-visual {
+        width: 100%;
+
+        min-height: 470px;
+    }
+
+    .dashboard-card {
+        max-width: 500px;
+    }
+
+
+    /* =========================
+       STATISTIQUES
+    ========================= */
+
+    .stats-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        row-gap: 10px;
+    }
+
+
+    /* =========================
+       SERVICES
+    ========================= */
+
+    .services-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    /* =========================
+       ABOUT
+    ========================= */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+
+        gap: 55px;
+    }
+
+    .about-visual {
+        min-height: 430px;
+    }
+
+    .about-content {
+        text-align: center;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .about-content h2,
+    .about-content p {
+        max-width: 750px;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================================
+   TABLETTES PORTRAIT / PETITS ÉCRANS
+   768px et moins
+========================================================= */
+
+@media (max-width: 768px) {
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    .menu-toggle {
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+    }
+
+    .navbar {
+        position: absolute;
+
+        top: 72px;
+
+        left: 4%;
+
+        right: 4%;
+
+        display: none;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 0;
+
+        padding: 15px;
+
+        border:
+            1px solid var(--border);
+
+        border-radius: 16px;
+
+        background:
+            var(--background);
+
+        box-shadow:
+            var(--shadow);
+
+        animation:
+            menuSlide 0.25s ease;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .navbar a {
+        padding: 14px 12px;
+
+        border-radius: 9px;
+    }
+
+    .navbar a:hover {
+        background:
+            var(--background-light);
+    }
+
+    .navbar a::after {
+        display: none;
+    }
+
+    .theme-toggle {
+        margin:
+            10px auto 4px;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        padding:
+            70px 0
+            80px;
+    }
+
+    .hero h1 {
+        font-size:
+            clamp(
+                40px,
+                9vw,
+                56px
+            );
+
+        letter-spacing: -1.8px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+
+    /* =========================
+       DASHBOARD
+    ========================= */
+
+    .hero-visual {
+        min-height: 420px;
+    }
+
+    .dashboard-card {
+        padding: 22px;
+
+        border-radius: 20px;
+    }
+
+    .chart {
+        height: 220px;
+
+        gap: 10px;
+    }
+
+    .dashboard-header strong {
+        font-size: 32px;
+    }
+
+    .floating-card-one {
+        top: 25px;
+
+        right: 0;
+    }
+
+    .floating-card-two {
+        left: 0;
+
+        bottom: 25px;
+    }
+
+
+    /* =========================
+       SECTIONS
+    ========================= */
+
+    .section {
+        padding:
+            80px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 45px;
+    }
+
+    .section-heading h2 {
+        font-size:
+            clamp(
+                32px,
+                7vw,
+                45px
+            );
+    }
+
+
+    /* =========================
+       SERVICES
+    ========================= */
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card p {
+        min-height: auto;
+    }
+
+
+    /* =========================
+       ABOUT
+    ========================= */
+
+    .about-visual {
+        min-height: 380px;
+    }
+
+    .about-box {
+        width: 80%;
+    }
+
+    .about-box strong {
+        font-size: 36px;
+    }
+
+
+    /* =========================
+       CTA
+    ========================= */
+
+    .cta-section {
+        padding:
+            80px 0;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer-grid {
+        gap: 35px;
+    }
+}
+
+
+/* =========================================================
+   SMARTPHONES
+   600px et moins
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 90%;
+    }
+
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    .logo-name {
+        font-size: 20px;
+    }
+
+    .logo-mark {
+        width: 39px;
+        height: 39px;
+    }
+
+
+    /* =========================
+       HERO
+    ========================= */
+
+    .hero {
+        padding:
+            60px 0
+            70px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+
+        letter-spacing: -1.5px;
+    }
+
+    .hero p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        width: 100%;
+
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-trust {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    /* =========================
+       DASHBOARD
+    ========================= */
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .dashboard-card {
+        width: 100%;
+
+        padding: 18px;
+    }
+
+    .dashboard-header {
+        margin-bottom: 18px;
+    }
+
+    .dashboard-header strong {
+        font-size: 28px;
+    }
+
+    .dashboard-header > span {
+        width: 36px;
+        height: 36px;
+    }
+
+    .chart {
+        height: 175px;
+
+        gap: 7px;
+
+        padding:
+            15px
+            5px
+            7px;
+    }
+
+    .dashboard-footer {
+        font-size: 9px;
+    }
+
+    .floating-card {
+        padding: 11px 13px;
+
+        border-radius: 13px;
+    }
+
+    .floating-card-one {
+        top: 5px;
+
+        right: -5px;
+    }
+
+    .floating-card-one strong {
+        font-size: 18px;
+    }
+
+    .floating-card-one span {
+        font-size: 9px;
+    }
+
+    .floating-card-two {
+        left: -5px;
+
+        bottom: 5px;
+    }
+
+    .floating-card-two strong {
+        font-size: 10px;
+    }
+
+    .floating-card-two small {
+        font-size: 8px;
+    }
+
+    .check {
+        width: 29px;
+        height: 29px;
+
+        font-size: 12px;
+    }
+
+
+    /* =========================
+       STATISTIQUES
+    ========================= */
+
+    .stats-section {
+        padding: 20px 0;
+    }
+
+    .stats-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 5px;
+    }
+
+    .stat {
+        padding: 13px 5px;
+    }
+
+    .stat strong {
+        font-size: 30px;
+    }
+
+    .stat span {
+        font-size: 11px;
+    }
+
+
+    /* =========================
+       SERVICES
+    ========================= */
+
+    .service-card {
+        padding: 25px;
+    }
+
+    .service-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+
+    /* =========================
+       ABOUT
+    ========================= */
+
+    .about-visual {
+        min-height: 330px;
+    }
+
+    .about-box {
+        width: 85%;
+
+        min-height: 230px;
+
+        padding: 25px;
+    }
+
+    .about-box strong {
+        font-size: 30px;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+    }
+
+
+    /* =========================
+       CTA
+    ========================= */
+
+    .cta-content h2 {
+        font-size: 37px;
+    }
+
+    .cta-content p {
+        font-size: 15px;
+    }
+
+    .cta-content .btn {
+        width: 100%;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+        padding-top: 60px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        padding:
+            20px 0;
+    }
+}
+
+
+/* =========================================================
+   TRÈS PETITS TÉLÉPHONES
+   420px et moins
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .logo-name {
+        font-size: 18px;
+    }
+
+    .logo-mark {
+        width: 36px;
+        height: 36px;
+
+        font-size: 16px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-badge {
+        font-size: 11px;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+    .about-content h2 {
+        font-size: 32px;
+    }
+
+    .about-box {
+        width: 90%;
+    }
+
+    .about-box strong {
+        font-size: 27px;
+    }
+
+    .stats-grid {
+        gap: 0;
+    }
+
+    .stat strong {
+        font-size: 26px;
+    }
+
+    .stat span {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================================
+   ANIMATION DU MENU MOBILE
+========================================================= */
+
+@keyframes menuSlide {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITÉ :
+   RÉDUIRE LES ANIMATIONS SI NÉCESSAIRE
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration:
+            0.01ms !important;
+
+        animation-iteration-count:
+            1 !important;
+
+        transition-duration:
+            0.01ms !important;
+    }
+}
+/* =========================================================
+   RESPONSIVE - ÉQUIPE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .team-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-content p {
+        min-height: auto;
+    }
+
+}
